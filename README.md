@@ -11,3 +11,5 @@ I'm passionate about programming, problem-solving, and building practical applic
 💻 Interested in Python, JavaScript, C, C++, Jupyter Notebook.
 
 🎯 Always learning, building, and growing.
+
+<img src="https://github-readme-stats.vercel.app/api?username=niushaneshati83&show_icons=true&theme=cobalt" />
