@@ -13,3 +13,4 @@ I'm passionate about programming, problem-solving, and building practical applic
 🎯 Always learning, building, and growing.
 
 <img src="https://github-readme-stats.vercel.app/api?username=niushaneshati83&show_icons=true&theme=cobalt" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niushaneshati83&hide_progress=false" />
